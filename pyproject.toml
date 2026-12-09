@@ -7,7 +7,9 @@ authors = [
     { name = "Javad Moradkhani", email = "mj.moradkhani@gmail.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "requests>=2.34.2",
+]
 
 [project.scripts]
 thesis-project = "thesis_project:main"
